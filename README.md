@@ -53,15 +53,19 @@ I build AI/ML and software systems, picking problems because they're interesting
 ┌─────────────────────────────┐
 │      ON AIR - TECH NEWS     │
 │ ─────────────────────────── │
-│ * Nvidia hits pause on chip │
-│ shipments to Southeast Asia │
-│ * Is Alice Huang a spy or   │
-│ not?                        │
-│ * X finally gets parental   │
-│ controls after 20 years     │
-│ * A month with the iPhone   │
-│ Duo has changed how I use   │
-│ my phone                    │
+│ * Iran reportedly used      │
+│ Starlink in military        │
+│ operations against U.S.     │
+│ * Anthropic denies that     │
+│ Claude is ‘trained to       │
+│ sabotage work’              │
+│ * OpenAI’s new countersuit  │
+│ accuses Apple of            │
+│ ‘unlawfully pressuring      │
+│ vendors’                    │
+│ * This new sports app is    │
+│ designed specifically for   │
+│ women’s sports              │
 └─────────────────────────────┘
           [___]___[___]
 ```
