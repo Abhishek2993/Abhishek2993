@@ -54,19 +54,18 @@ I build AI/ML and software systems, picking problems because they're interesting
 ┌─────────────────────────────┐
 │      ON AIR - TECH NEWS     │
 │ ─────────────────────────── │
-│ * Iran reportedly used      │
-│ Starlink in military        │
-│ operations against U.S.     │
-│ * Anthropic denies that     │
-│ Claude is ‘trained to       │
-│ sabotage work’              │
-│ * OpenAI’s new countersuit  │
-│ accuses Apple of            │
-│ ‘unlawfully pressuring      │
-│ vendors’                    │
-│ * This new sports app is    │
-│ designed specifically for   │
-│ women’s sports              │
+│ * India’s Astrobase raises  │
+│ $75M to build SpaceX-style  │
+│ reusable rockets            │
+│ * From smart contact lenses │
+│ to smart bandages, tech is  │
+│ getting closer to the human │
+│ body                        │
+│ * Whatever you do with AI,  │
+│ don’t use it to secretly    │
+│ record your dates           │
+│ * Is the newsletter         │
+│ business slowing down?      │
 └─────────────────────────────┘
           [___]___[___]
 ```
