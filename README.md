@@ -54,18 +54,18 @@ I build AI/ML and software systems, picking problems because they're interesting
 ┌─────────────────────────────┐
 │      ON AIR - TECH NEWS     │
 │ ─────────────────────────── │
-│ * India’s Astrobase raises  │
-│ $75M to build SpaceX-style  │
-│ reusable rockets            │
-│ * From smart contact lenses │
-│ to smart bandages, tech is  │
-│ getting closer to the human │
-│ body                        │
-│ * Whatever you do with AI,  │
-│ don’t use it to secretly    │
-│ record your dates           │
-│ * Is the newsletter         │
-│ business slowing down?      │
+│ * Pure raises $13 million   │
+│ to build a modern market    │
+│ for precious metals         │
+│ * Khosla Ventures files to  │
+│ raise more than $6B across  │
+│ three new funds             │
+│ * FoodMarble raises $8.9M   │
+│ to use breath tests and AI  │
+│ to decode the gut           │
+│ microbiome                  │
+│ * YouTube launches year-end │
+│ recaps for videos and music │
 └─────────────────────────────┘
           [___]___[___]
 ```
