@@ -54,18 +54,18 @@ I build AI/ML and software systems, picking problems because they're interesting
 ┌─────────────────────────────┐
 │      ON AIR - TECH NEWS     │
 │ ─────────────────────────── │
-│ * Pure raises $13 million   │
-│ to build a modern market    │
-│ for precious metals         │
-│ * Khosla Ventures files to  │
-│ raise more than $6B across  │
-│ three new funds             │
-│ * FoodMarble raises $8.9M   │
-│ to use breath tests and AI  │
-│ to decode the gut           │
-│ microbiome                  │
-│ * YouTube launches year-end │
-│ recaps for videos and music │
+│ * Flock to lay off 28% of   │
+│ its staff                   │
+│ * Perplexity caught an      │
+│ autonomous AI hacker trying │
+│ to steal tokens             │
+│ * Mastodon redesigns its    │
+│ app, putting custom feeds   │
+│ in the spotlight            │
+│ * Hacking group claims data │
+│ breach at therapy platform  │
+│ LifeStance by mass-emailing │
+│ patients                    │
 └─────────────────────────────┘
           [___]___[___]
 ```
