@@ -54,18 +54,18 @@ I build AI/ML and software systems, picking problems because they're interesting
 ┌─────────────────────────────┐
 │      ON AIR - TECH NEWS     │
 │ ─────────────────────────── │
-│ * Flock to lay off 28% of   │
-│ its staff                   │
-│ * Perplexity caught an      │
-│ autonomous AI hacker trying │
-│ to steal tokens             │
-│ * Mastodon redesigns its    │
-│ app, putting custom feeds   │
-│ in the spotlight            │
-│ * Hacking group claims data │
-│ breach at therapy platform  │
-│ LifeStance by mass-emailing │
-│ patients                    │
+│ * Jensen Huang lied to      │
+│ Congress and should be      │
+│ prosecuted, Warren says     │
+│ * Inference startup Baseten │
+│ raises $3B at $30B          │
+│ valuation                   │
+│ * Trump backs congressional │
+│ investigation into Nvidia   │
+│ CEO Jensen Huang            │
+│ * Vibe-coding startups look │
+│ to advertising for growth,  │
+│ but spam risks loom         │
 └─────────────────────────────┘
           [___]___[___]
 ```
