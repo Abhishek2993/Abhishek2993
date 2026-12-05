@@ -54,18 +54,19 @@ I build AI/ML and software systems, picking problems because they're interesting
 ┌─────────────────────────────┐
 │      ON AIR - TECH NEWS     │
 │ ─────────────────────────── │
-│ * Jensen Huang lied to      │
-│ Congress and should be      │
-│ prosecuted, Warren says     │
-│ * Inference startup Baseten │
-│ raises $3B at $30B          │
-│ valuation                   │
-│ * Trump backs congressional │
-│ investigation into Nvidia   │
-│ CEO Jensen Huang            │
-│ * Vibe-coding startups look │
-│ to advertising for growth,  │
-│ but spam risks loom         │
+│ * In new SEC filing, Nvidia │
+│ faults its own bosses as    │
+│ Huang probe continues       │
+│ * OpenAI’s annualized       │
+│ revenue reportedly hovers   │
+│ at $50B                     │
+│ * Yo is back to remind us   │
+│ of a time when the internet │
+│ was fun                     │
+│ * TSMC adds $100B to        │
+│ Arizona factory because     │
+│ everyone is thirsty for     │
+│ chips                       │
 └─────────────────────────────┘
           [___]___[___]
 ```
