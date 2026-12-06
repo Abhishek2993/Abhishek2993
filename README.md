@@ -54,19 +54,19 @@ I build AI/ML and software systems, picking problems because they're interesting
 ┌─────────────────────────────┐
 │      ON AIR - TECH NEWS     │
 │ ─────────────────────────── │
-│ * In new SEC filing, Nvidia │
-│ faults its own bosses as    │
-│ Huang probe continues       │
-│ * OpenAI’s annualized       │
-│ revenue reportedly hovers   │
-│ at $50B                     │
-│ * Yo is back to remind us   │
-│ of a time when the internet │
-│ was fun                     │
-│ * TSMC adds $100B to        │
-│ Arizona factory because     │
-│ everyone is thirsty for     │
-│ chips                       │
+│ * OpenAI and Anthropic say  │
+│ newfound cryptography       │
+│ vulnerabilities ‘aren’t an  │
+│ immediate…                  │
+│ * YouTube says it’s cutting │
+│ off ‘fully AI’ tracks from  │
+│ subscription payouts        │
+│ * XGIMI Elfin Flip 4K       │
+│ projector review:           │
+│ Impressive picture quality  │
+│ in a compact package        │
+│ * Jensen Huang does not     │
+│ recall                      │
 └─────────────────────────────┘
           [___]___[___]
 ```
