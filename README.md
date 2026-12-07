@@ -54,19 +54,21 @@ I build AI/ML and software systems, picking problems because they're interesting
 ┌─────────────────────────────┐
 │      ON AIR - TECH NEWS     │
 │ ─────────────────────────── │
-│ * OpenAI and Anthropic say  │
-│ newfound cryptography       │
-│ vulnerabilities ‘aren’t an  │
-│ immediate…                  │
-│ * YouTube says it’s cutting │
-│ off ‘fully AI’ tracks from  │
-│ subscription payouts        │
-│ * XGIMI Elfin Flip 4K       │
-│ projector review:           │
-│ Impressive picture quality  │
-│ in a compact package        │
-│ * Jensen Huang does not     │
-│ recall                      │
+│ * Vibe-coding startup       │
+│ Anything shuts down its AI  │
+│ app builder a year after    │
+│ reaching $100M…             │
+│ * SNL lampoons the          │
+│ ‘bipartisan whoopass’ of    │
+│ Jensen Huang’s Senate       │
+│ hearing                     │
+│ * Attorney General Todd     │
+│ Blanche doesn’t think       │
+│ Nvidia committed any crimes │
+│ * TechCrunch Mobility:      │
+│ Motional CEO on Zoox, AI,   │
+│ and Hyundai’s role in       │
+│ scaling robotaxis           │
 └─────────────────────────────┘
           [___]___[___]
 ```
