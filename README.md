@@ -54,21 +54,19 @@ I build AI/ML and software systems, picking problems because they're interesting
 ┌─────────────────────────────┐
 │      ON AIR - TECH NEWS     │
 │ ─────────────────────────── │
-│ * Vibe-coding startup       │
-│ Anything shuts down its AI  │
-│ app builder a year after    │
-│ reaching $100M…             │
-│ * SNL lampoons the          │
-│ ‘bipartisan whoopass’ of    │
-│ Jensen Huang’s Senate       │
-│ hearing                     │
-│ * Attorney General Todd     │
-│ Blanche doesn’t think       │
-│ Nvidia committed any crimes │
-│ * TechCrunch Mobility:      │
-│ Motional CEO on Zoox, AI,   │
-│ and Hyundai’s role in       │
-│ scaling robotaxis           │
+│ * Instinct and DoorDash     │
+│ team up for agent-led       │
+│ deliveries                  │
+│ * Allstate CEO says         │
+│ widespread tech outage was  │
+│ ‘necessary’ and done        │
+│ ‘intentionally’             │
+│ * Nvidia’s secret deal with │
+│ Beijing regulators helped   │
+│ Chinese AI labs catch up    │
+│ * Suno wants to redefine    │
+│ what counts as AI-generated │
+│ music with new label        │
 └─────────────────────────────┘
           [___]___[___]
 ```
