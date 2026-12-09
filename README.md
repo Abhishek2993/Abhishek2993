@@ -54,19 +54,21 @@ I build AI/ML and software systems, picking problems because they're interesting
 ┌─────────────────────────────┐
 │      ON AIR - TECH NEWS     │
 │ ─────────────────────────── │
-│ * Instinct and DoorDash     │
-│ team up for agent-led       │
-│ deliveries                  │
-│ * Allstate CEO says         │
-│ widespread tech outage was  │
-│ ‘necessary’ and done        │
-│ ‘intentionally’             │
-│ * Nvidia’s secret deal with │
-│ Beijing regulators helped   │
-│ Chinese AI labs catch up    │
-│ * Suno wants to redefine    │
-│ what counts as AI-generated │
-│ music with new label        │
+│ * Fusion startup Realta     │
+│ clears a key heat threshold │
+│ on the road to a power      │
+│ plant                       │
+│ * Elon Musk’s Tesla-SpaceX  │
+│ mega-merger was never going │
+│ to add up                   │
+│ * Microsoft calls for AI    │
+│ laws, warning that agents   │
+│ are slipping out of human   │
+│ control                     │
+│ * Robotics startup Mecka    │
+│ raises $126M at $1.4B       │
+│ valuation just 2 months     │
+│ after last round            │
 └─────────────────────────────┘
           [___]___[___]
 ```
