@@ -54,21 +54,19 @@ I build AI/ML and software systems, picking problems because they're interesting
 ┌─────────────────────────────┐
 │      ON AIR - TECH NEWS     │
 │ ─────────────────────────── │
-│ * Fusion startup Realta     │
-│ clears a key heat threshold │
-│ on the road to a power      │
-│ plant                       │
-│ * Elon Musk’s Tesla-SpaceX  │
-│ mega-merger was never going │
-│ to add up                   │
-│ * Microsoft calls for AI    │
-│ laws, warning that agents   │
-│ are slipping out of human   │
-│ control                     │
-│ * Robotics startup Mecka    │
-│ raises $126M at $1.4B       │
-│ valuation just 2 months     │
-│ after last round            │
+│ * Government immigration    │
+│ systems around the world    │
+│ exposed millions of         │
+│ people’s passports…         │
+│ * Palantir alums hit $1.35B │
+│ valuation betting on what   │
+│ AI coding tools miss        │
+│ * Uber launches EV charging │
+│ features to get more        │
+│ drivers to go electric      │
+│ * Nothing plans to be more  │
+│ than a challenger in AI     │
+│ wearables, says Carl Pei    │
 └─────────────────────────────┘
           [___]___[___]
 ```
