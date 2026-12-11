@@ -54,19 +54,18 @@ I build AI/ML and software systems, picking problems because they're interesting
 ┌─────────────────────────────┐
 │      ON AIR - TECH NEWS     │
 │ ─────────────────────────── │
-│ * Government immigration    │
-│ systems around the world    │
-│ exposed millions of         │
-│ people’s passports…         │
-│ * Palantir alums hit $1.35B │
-│ valuation betting on what   │
-│ AI coding tools miss        │
-│ * Uber launches EV charging │
-│ features to get more        │
-│ drivers to go electric      │
-│ * Nothing plans to be more  │
-│ than a challenger in AI     │
-│ wearables, says Carl Pei    │
+│ * AI agent Instinct rolls   │
+│ out its own app ahead of    │
+│ WhatsApp removal            │
+│ * Ex-special forces         │
+│ founders raise $24.5M to    │
+│ bring military tactics to   │
+│ disasters                   │
+│ * Nvidia’s stock gives back │
+│ its Huang bump entirely     │
+│ * It shouldn’t be this easy │
+│ to launch an online smear   │
+│ campaign                    │
 └─────────────────────────────┘
           [___]___[___]
 ```
