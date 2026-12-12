@@ -54,18 +54,19 @@ I build AI/ML and software systems, picking problems because they're interesting
 ┌─────────────────────────────┐
 │      ON AIR - TECH NEWS     │
 │ ─────────────────────────── │
-│ * AI agent Instinct rolls   │
-│ out its own app ahead of    │
-│ WhatsApp removal            │
-│ * Ex-special forces         │
-│ founders raise $24.5M to    │
-│ bring military tactics to   │
-│ disasters                   │
-│ * Nvidia’s stock gives back │
-│ its Huang bump entirely     │
-│ * It shouldn’t be this easy │
-│ to launch an online smear   │
-│ campaign                    │
+│ * Zoox co-founder’s newest  │
+│ project is a shape-shifting │
+│ delivery robot              │
+│ * SpaceX is building a      │
+│ 64-foot wall around its     │
+│ data center. Will it stop   │
+│ complaints?                 │
+│ * Anthropic co-founder Tom  │
+│ Brown is giving kids a      │
+│ piece of the AI boom        │
+│ * Threads gets its own      │
+│ version of Instagram’s      │
+│ ‘Close Friends’             │
 └─────────────────────────────┘
           [___]___[___]
 ```
