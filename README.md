@@ -54,19 +54,18 @@ I build AI/ML and software systems, picking problems because they're interesting
 ┌─────────────────────────────┐
 │      ON AIR - TECH NEWS     │
 │ ─────────────────────────── │
-│ * Zoox co-founder’s newest  │
-│ project is a shape-shifting │
-│ delivery robot              │
-│ * SpaceX is building a      │
-│ 64-foot wall around its     │
-│ data center. Will it stop   │
-│ complaints?                 │
-│ * Anthropic co-founder Tom  │
-│ Brown is giving kids a      │
-│ piece of the AI boom        │
-│ * Threads gets its own      │
-│ version of Instagram’s      │
-│ ‘Close Friends’             │
+│ * Brooklyn’s Pioneer Works  │
+│ says it’s ‘deeply sorry’    │
+│ for hosting Palantir party  │
+│ * Google may have paused    │
+│ its work with data labeling │
+│ startup Mercor              │
+│ * Done obsessing over       │
+│ Spotify Wrapped? Meet the   │
+│ copycats                    │
+│ * Can Rivian’s adventurous  │
+│ spirit survive the robotaxi │
+│ era?                        │
 └─────────────────────────────┘
           [___]___[___]
 ```
