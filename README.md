@@ -54,18 +54,17 @@ I build AI/ML and software systems, picking problems because they're interesting
 ┌─────────────────────────────┐
 │      ON AIR - TECH NEWS     │
 │ ─────────────────────────── │
-│ * Brooklyn’s Pioneer Works  │
-│ says it’s ‘deeply sorry’    │
-│ for hosting Palantir party  │
-│ * Google may have paused    │
-│ its work with data labeling │
-│ startup Mercor              │
-│ * Done obsessing over       │
-│ Spotify Wrapped? Meet the   │
-│ copycats                    │
-│ * Can Rivian’s adventurous  │
-│ spirit survive the robotaxi │
-│ era?                        │
+│ * In 2027, Apple could      │
+│ launch smart glasses and so │
+│ many iPhones                │
+│ * The best apps to make new │
+│ friends right now           │
+│ * Claude users’ biggest     │
+│ request is AI safety        │
+│ * The quiet DC outfit that  │
+│ helped crack open Megaspeed │
+│ says it’s ‘just the tip of  │
+│ the…                        │
 └─────────────────────────────┘
           [___]___[___]
 ```
