@@ -54,17 +54,20 @@ I build AI/ML and software systems, picking problems because they're interesting
 ┌─────────────────────────────┐
 │      ON AIR - TECH NEWS     │
 │ ─────────────────────────── │
-│ * In 2027, Apple could      │
-│ launch smart glasses and so │
-│ many iPhones                │
-│ * The best apps to make new │
-│ friends right now           │
-│ * Claude users’ biggest     │
-│ request is AI safety        │
-│ * The quiet DC outfit that  │
-│ helped crack open Megaspeed │
-│ says it’s ‘just the tip of  │
-│ the…                        │
+│ * As Stripe shows no signs  │
+│ of an IPO, Sequoia raises   │
+│ massive new Stripe-only     │
+│ fund                        │
+│ * Tesla gets green light to │
+│ sell its assisted driving   │
+│ software across the EU      │
+│ * GM’s CEO succession plans │
+│ are being shaped by AI,     │
+│ autonomy, and robotics      │
+│ * Apple expands the App     │
+│ Store’s business model by   │
+│ letting devs offer group    │
+│ subscriptions               │
 └─────────────────────────────┘
           [___]___[___]
 ```
