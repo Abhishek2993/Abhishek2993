@@ -54,20 +54,19 @@ I build AI/ML and software systems, picking problems because they're interesting
 ┌─────────────────────────────┐
 │      ON AIR - TECH NEWS     │
 │ ─────────────────────────── │
-│ * As Stripe shows no signs  │
-│ of an IPO, Sequoia raises   │
-│ massive new Stripe-only     │
-│ fund                        │
-│ * Tesla gets green light to │
-│ sell its assisted driving   │
-│ software across the EU      │
-│ * GM’s CEO succession plans │
-│ are being shaped by AI,     │
-│ autonomy, and robotics      │
-│ * Apple expands the App     │
-│ Store’s business model by   │
-│ letting devs offer group    │
-│ subscriptions               │
+│ * Vanta lays off 16% of     │
+│ staff, CEO says company got │
+│ more sluggish as it grew    │
+│ * Meta brings Muse to India │
+│ after forcing Instinct off  │
+│ WhatsApp                    │
+│ * Three former Sequoia      │
+│ investors raise $335M to    │
+│ make 20 bets on Indian      │
+│ founders                    │
+│ * Cash cow? Halter’s smart  │
+│ collars now have it valued  │
+│ at $5.3B                    │
 └─────────────────────────────┘
           [___]___[___]
 ```
