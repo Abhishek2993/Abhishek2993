@@ -54,19 +54,19 @@ I build AI/ML and software systems, picking problems because they're interesting
 ┌─────────────────────────────┐
 │      ON AIR - TECH NEWS     │
 │ ─────────────────────────── │
-│ * Vanta lays off 16% of     │
-│ staff, CEO says company got │
-│ more sluggish as it grew    │
-│ * Meta brings Muse to India │
-│ after forcing Instinct off  │
-│ WhatsApp                    │
-│ * Three former Sequoia      │
-│ investors raise $335M to    │
-│ make 20 bets on Indian      │
-│ founders                    │
-│ * Cash cow? Halter’s smart  │
-│ collars now have it valued  │
-│ at $5.3B                    │
+│ * How Higgsfield built a    │
+│ fast-growing business       │
+│ around AI video             │
+│ * Apple’s Vision Pro “feels │
+│ like a dead product” to its │
+│ own retail staff            │
+│ * Meta’s Muse can now make  │
+│ images and videos, so brace │
+│ for holiday AI slop         │
+│ * Former AI researchers     │
+│ allege OpenAI and Anthropic │
+│ bent safety standards to    │
+│ stay…                       │
 └─────────────────────────────┘
           [___]___[___]
 ```
