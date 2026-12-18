@@ -54,19 +54,20 @@ I build AI/ML and software systems, picking problems because they're interesting
 ┌─────────────────────────────┐
 │      ON AIR - TECH NEWS     │
 │ ─────────────────────────── │
-│ * How Higgsfield built a    │
-│ fast-growing business       │
-│ around AI video             │
-│ * Apple’s Vision Pro “feels │
-│ like a dead product” to its │
-│ own retail staff            │
-│ * Meta’s Muse can now make  │
-│ images and videos, so brace │
-│ for holiday AI slop         │
-│ * Former AI researchers     │
-│ allege OpenAI and Anthropic │
-│ bent safety standards to    │
-│ stay…                       │
+│ * Thinking Machines         │
+│ launches its real-time AI   │
+│ model in limited preview,   │
+│ about seven months…         │
+│ * India’s deep tech         │
+│ ambitions collide with its  │
+│ VCs’ risk appetite          │
+│ * Tesla Cybercab crash in   │
+│ Texas comes amid robotaxi   │
+│ expansion                   │
+│ * Grok offered suicide      │
+│ advice to a man who gambled │
+│ away his savings, lawsuit   │
+│ says                        │
 └─────────────────────────────┘
           [___]___[___]
 ```
