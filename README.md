@@ -54,20 +54,17 @@ I build AI/ML and software systems, picking problems because they're interesting
 ┌─────────────────────────────┐
 │      ON AIR - TECH NEWS     │
 │ ─────────────────────────── │
-│ * Thinking Machines         │
-│ launches its real-time AI   │
-│ model in limited preview,   │
-│ about seven months…         │
-│ * India’s deep tech         │
-│ ambitions collide with its  │
-│ VCs’ risk appetite          │
-│ * Tesla Cybercab crash in   │
-│ Texas comes amid robotaxi   │
-│ expansion                   │
-│ * Grok offered suicide      │
-│ advice to a man who gambled │
-│ away his savings, lawsuit   │
-│ says                        │
+│ * Cybersecurity leaders are │
+│ not alright                 │
+│ * What Colossal didn’t say  │
+│ about its dire wolves       │
+│ * a16z star Martin Casado   │
+│ on why we shouldn’t fear an │
+│ AI security apocalypse      │
+│ * Sequoia’s returns hold    │
+│ up, most of its peers do    │
+│ not, UC’s portfolio         │
+│ indicates                   │
 └─────────────────────────────┘
           [___]___[___]
 ```
