@@ -54,17 +54,21 @@ I build AI/ML and software systems, picking problems because they're interesting
 ┌─────────────────────────────┐
 │      ON AIR - TECH NEWS     │
 │ ─────────────────────────── │
-│ * Cybersecurity leaders are │
-│ not alright                 │
-│ * What Colossal didn’t say  │
-│ about its dire wolves       │
-│ * a16z star Martin Casado   │
-│ on why we shouldn’t fear an │
-│ AI security apocalypse      │
-│ * Sequoia’s returns hold    │
-│ up, most of its peers do    │
-│ not, UC’s portfolio         │
-│ indicates                   │
+│ * Kathy Hochul’s veto looks │
+│ like good news for NYC      │
+│ surveillance pricing ban    │
+│ * FAA whistleblower says AI │
+│ rollout is leaving air      │
+│ traffic controllers         │
+│ ‘confused and…              │
+│ * Is Anthropic restricting  │
+│ AI research for safety — or │
+│ to ‘kneecap’ its            │
+│ competitors?                │
+│ * The Xteink X4 Classic is  │
+│ a great mini-reader, but    │
+│ it’s not really             │
+│ distraction-free            │
 └─────────────────────────────┘
           [___]___[___]
 ```
