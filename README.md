@@ -54,21 +54,15 @@ I build AI/ML and software systems, picking problems because they're interesting
 ┌─────────────────────────────┐
 │      ON AIR - TECH NEWS     │
 │ ─────────────────────────── │
-│ * Kathy Hochul’s veto looks │
-│ like good news for NYC      │
-│ surveillance pricing ban    │
-│ * FAA whistleblower says AI │
-│ rollout is leaving air      │
-│ traffic controllers         │
-│ ‘confused and…              │
-│ * Is Anthropic restricting  │
-│ AI research for safety — or │
-│ to ‘kneecap’ its            │
-│ competitors?                │
-│ * The Xteink X4 Classic is  │
-│ a great mini-reader, but    │
-│ it’s not really             │
-│ distraction-free            │
+│ * In India, astrology apps  │
+│ have overtaken dating apps, │
+│ with a boost from AI        │
+│ * ‘Dune’ director says      │
+│ ‘there’s no AI in the film’ │
+│ * US Senate passes new chip │
+│ export controls             │
+│ * The underrated pleasures  │
+│ of an internet radio        │
 └─────────────────────────────┘
           [___]___[___]
 ```
