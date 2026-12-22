@@ -54,15 +54,20 @@ I build AI/ML and software systems, picking problems because they're interesting
 ┌─────────────────────────────┐
 │      ON AIR - TECH NEWS     │
 │ ─────────────────────────── │
-│ * In India, astrology apps  │
-│ have overtaken dating apps, │
-│ with a boost from AI        │
-│ * ‘Dune’ director says      │
-│ ‘there’s no AI in the film’ │
-│ * US Senate passes new chip │
-│ export controls             │
-│ * The underrated pleasures  │
-│ of an internet radio        │
+│ * Microsoft CEO blasts AI   │
+│ labs for creating a         │
+│ cybersecurity crisis —then  │
+│ cashing in on it            │
+│ * This retro-looking        │
+│ Bluetooth speaker from      │
+│ Syitren is my new favorite  │
+│ desktop accessory           │
+│ * Less diligence, smaller   │
+│ stakes — how VC has changed │
+│ in the last decade          │
+│ * OpenAI is loosening       │
+│ restrictions on its models  │
+│ for cybersecurity pros      │
 └─────────────────────────────┘
           [___]___[___]
 ```
