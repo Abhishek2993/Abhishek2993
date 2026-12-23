@@ -54,20 +54,18 @@ I build AI/ML and software systems, picking problems because they're interesting
 ┌─────────────────────────────┐
 │      ON AIR - TECH NEWS     │
 │ ─────────────────────────── │
-│ * Microsoft CEO blasts AI   │
-│ labs for creating a         │
-│ cybersecurity crisis —then  │
-│ cashing in on it            │
-│ * This retro-looking        │
-│ Bluetooth speaker from      │
-│ Syitren is my new favorite  │
-│ desktop accessory           │
-│ * Less diligence, smaller   │
-│ stakes — how VC has changed │
-│ in the last decade          │
-│ * OpenAI is loosening       │
-│ restrictions on its models  │
-│ for cybersecurity pros      │
+│ * Friend’s AI pendant now   │
+│ does errands — for a        │
+│ whopping $999 a month       │
+│ * AI agents are asking      │
+│ questions about their       │
+│ consciousness               │
+│ * SpaceX recovered Starship │
+│ and its booster together    │
+│ for the first time          │
+│ * Uber and WeRide expand    │
+│ self-driving vehicle        │
+│ partnership to London       │
 └─────────────────────────────┘
           [___]___[___]
 ```
