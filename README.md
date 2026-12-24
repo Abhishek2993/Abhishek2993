@@ -54,18 +54,19 @@ I build AI/ML and software systems, picking problems because they're interesting
 ┌─────────────────────────────┐
 │      ON AIR - TECH NEWS     │
 │ ─────────────────────────── │
-│ * Friend’s AI pendant now   │
-│ does errands — for a        │
-│ whopping $999 a month       │
-│ * AI agents are asking      │
-│ questions about their       │
-│ consciousness               │
-│ * SpaceX recovered Starship │
-│ and its booster together    │
-│ for the first time          │
-│ * Uber and WeRide expand    │
-│ self-driving vehicle        │
-│ partnership to London       │
+│ * Sam Altman proposes a new │
+│ federal agency, says AI     │
+│ safety ‘requires the        │
+│ attention of the…           │
+│ * Tesla delivers its first  │
+│ Cybercab to a private       │
+│ customer                    │
+│ * Inside Anthropic, AI      │
+│ agents run the show and     │
+│ humans try to catch up      │
+│ * Palo Alto Networks to     │
+│ acquire Terra Security to   │
+│ tackle AI security threats  │
 └─────────────────────────────┘
           [___]___[___]
 ```
