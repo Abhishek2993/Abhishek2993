@@ -54,19 +54,17 @@ I build AI/ML and software systems, picking problems because they're interesting
 ┌─────────────────────────────┐
 │      ON AIR - TECH NEWS     │
 │ ─────────────────────────── │
-│ * Sam Altman proposes a new │
-│ federal agency, says AI     │
-│ safety ‘requires the        │
-│ attention of the…           │
-│ * Tesla delivers its first  │
-│ Cybercab to a private       │
-│ customer                    │
-│ * Inside Anthropic, AI      │
-│ agents run the show and     │
-│ humans try to catch up      │
-│ * Palo Alto Networks to     │
-│ acquire Terra Security to   │
-│ tackle AI security threats  │
+│ * In defense of OpenAI’s    │
+│ anti-capitalist poet AI     │
+│ agents                      │
+│ * Maven Pet tracks your     │
+│ dog’s vitals so you can     │
+│ chew them over with AI      │
+│ * Why tech made us feel     │
+│ insane this year            │
+│ * Roblox to pay $75M to     │
+│ settle Texas child safety   │
+│ lawsuit                     │
 └─────────────────────────────┘
           [___]___[___]
 ```
