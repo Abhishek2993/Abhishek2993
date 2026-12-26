@@ -54,17 +54,17 @@ I build AI/ML and software systems, picking problems because they're interesting
 ┌─────────────────────────────┐
 │      ON AIR - TECH NEWS     │
 │ ─────────────────────────── │
+│ * A look back at the        │
+│ European unicorns of 2026   │
+│ * 2026 was the year AI      │
+│ pace-quitting became a      │
+│ thing                       │
 │ * In defense of OpenAI’s    │
 │ anti-capitalist poet AI     │
 │ agents                      │
 │ * Maven Pet tracks your     │
 │ dog’s vitals so you can     │
 │ chew them over with AI      │
-│ * Why tech made us feel     │
-│ insane this year            │
-│ * Roblox to pay $75M to     │
-│ settle Texas child safety   │
-│ lawsuit                     │
 └─────────────────────────────┘
           [___]___[___]
 ```
