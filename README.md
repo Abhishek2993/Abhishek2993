@@ -54,18 +54,18 @@ I build AI/ML and software systems, picking problems because they're interesting
 ┌─────────────────────────────┐
 │      ON AIR - TECH NEWS     │
 │ ─────────────────────────── │
-│ * North Korean crypto hacks │
-│ are reportedly powered by   │
-│ AI and social engineering   │
-│ * It’s a tough time for     │
-│ influencers                 │
-│ * Study finds AI chatbots   │
-│ abandon safe medical advice │
-│ when users push back        │
-│ * The 17 top automotive,    │
-│ transportation, space, and  │
-│ defense tech startups from  │
-│ Disrupt…                    │
+│ * Trump warns Republicans   │
+│ that chip export bill would │
+│ make attack on Taiwan       │
+│ ‘inevitable’                │
+│ * Tired of doomscrolling?   │
+│ Try these apps instead      │
+│ * Elizabeth Holmes has a    │
+│ new legal team              │
+│ * Google says it’s adding   │
+│ guardrails to prevent       │
+│ Gemini from weakening       │
+│ cryptography                │
 └─────────────────────────────┘
           [___]___[___]
 ```
