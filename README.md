@@ -54,18 +54,17 @@ I build AI/ML and software systems, picking problems because they're interesting
 ┌─────────────────────────────┐
 │      ON AIR - TECH NEWS     │
 │ ─────────────────────────── │
-│ * Trump warns Republicans   │
-│ that chip export bill would │
-│ make attack on Taiwan       │
-│ ‘inevitable’                │
-│ * Tired of doomscrolling?   │
-│ Try these apps instead      │
-│ * Elizabeth Holmes has a    │
-│ new legal team              │
-│ * Google says it’s adding   │
-│ guardrails to prevent       │
-│ Gemini from weakening       │
-│ cryptography                │
+│ * AI’s gift to workers in   │
+│ 2027 could be more security │
+│ holes to patch              │
+│ * Can a word-guessing game  │
+│ keep AI under control?      │
+│ * Megaspeed now faces       │
+│ criminal charges in         │
+│ Singapore                   │
+│ * When OpenAI ships your    │
+│ roadmap: 5 lessons for AI   │
+│ founders in 2027            │
 └─────────────────────────────┘
           [___]___[___]
 ```
