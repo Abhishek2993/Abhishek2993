@@ -54,17 +54,20 @@ I build AI/ML and software systems, picking problems because they're interesting
 ┌─────────────────────────────┐
 │      ON AIR - TECH NEWS     │
 │ ─────────────────────────── │
-│ * AI’s gift to workers in   │
-│ 2027 could be more security │
-│ holes to patch              │
-│ * Can a word-guessing game  │
-│ keep AI under control?      │
-│ * Megaspeed now faces       │
-│ criminal charges in         │
-│ Singapore                   │
-│ * When OpenAI ships your    │
-│ roadmap: 5 lessons for AI   │
-│ founders in 2027            │
+│ * Meta has been selling a   │
+│ sunny story about AI, but   │
+│ in private, its chief AI    │
+│ officer…                    │
+│ * We dug, we pestered, we   │
+│ published: our favorite     │
+│ scoops of 2026              │
+│ * XPeng CEO says humanoid   │
+│ robots could become more    │
+│ profitable than its cars    │
+│ * SpaceX made Future        │
+│ Ventures’ investors a lot   │
+│ of money. Now they want     │
+│ more.                       │
 └─────────────────────────────┘
           [___]___[___]
 ```
