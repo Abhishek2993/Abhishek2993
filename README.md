@@ -54,20 +54,18 @@ I build AI/ML and software systems, picking problems because they're interesting
 ┌─────────────────────────────┐
 │      ON AIR - TECH NEWS     │
 │ ─────────────────────────── │
-│ * Meta has been selling a   │
-│ sunny story about AI, but   │
-│ in private, its chief AI    │
-│ officer…                    │
-│ * We dug, we pestered, we   │
-│ published: our favorite     │
-│ scoops of 2026              │
-│ * XPeng CEO says humanoid   │
-│ robots could become more    │
-│ profitable than its cars    │
-│ * SpaceX made Future        │
-│ Ventures’ investors a lot   │
-│ of money. Now they want     │
-│ more.                       │
+│ * Is Kalshi stacked against │
+│ the little guy?             │
+│ * The worst hacks,          │
+│ breaches, and cyberattacks  │
+│ of 2026                     │
+│ * Geothermal promises to    │
+│ start reshaping the grid in │
+│ 2027                        │
+│ * Treating yourself after   │
+│ the holidays? How Oura Ring │
+│ 5 and RingConn Gen 3        │
+│ compare                     │
 └─────────────────────────────┘
           [___]___[___]
 ```
