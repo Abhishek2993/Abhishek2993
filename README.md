@@ -54,18 +54,19 @@ I build AI/ML and software systems, picking problems because they're interesting
 ┌─────────────────────────────┐
 │      ON AIR - TECH NEWS     │
 │ ─────────────────────────── │
-│ * Is Kalshi stacked against │
-│ the little guy?             │
-│ * The worst hacks,          │
-│ breaches, and cyberattacks  │
-│ of 2026                     │
-│ * Geothermal promises to    │
-│ start reshaping the grid in │
-│ 2027                        │
-│ * Treating yourself after   │
-│ the holidays? How Oura Ring │
-│ 5 and RingConn Gen 3        │
-│ compare                     │
+│ * The government squeezes   │
+│ in one more startup stake   │
+│ before 2027                 │
+│ * AI is coming up with math │
+│ that even experts find      │
+│ strange                     │
+│ * The AI graveyard: a       │
+│ running list of projects    │
+│ and startups that didn’t    │
+│ make it                     │
+│ * Elizabeth Holmes heads    │
+│ into 2027 still fighting    │
+│ her conviction              │
 └─────────────────────────────┘
           [___]___[___]
 ```
