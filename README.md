@@ -54,19 +54,18 @@ I build AI/ML and software systems, picking problems because they're interesting
 ┌─────────────────────────────┐
 │      ON AIR - TECH NEWS     │
 │ ─────────────────────────── │
+│ * How to regain control of  │
+│ your feed if you’re         │
+│ sticking with social media  │
+│ * SPACs are back, and robot │
+│ makers are lining up to use │
+│ them                        │
 │ * The government squeezes   │
 │ in one more startup stake   │
 │ before 2027                 │
 │ * AI is coming up with math │
 │ that even experts find      │
 │ strange                     │
-│ * The AI graveyard: a       │
-│ running list of projects    │
-│ and startups that didn’t    │
-│ make it                     │
-│ * Elizabeth Holmes heads    │
-│ into 2027 still fighting    │
-│ her conviction              │
 └─────────────────────────────┘
           [___]___[___]
 ```
